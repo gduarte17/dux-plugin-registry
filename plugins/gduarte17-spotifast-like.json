@@ -1,0 +1,14 @@
+{
+    "id": "spotifastLike",
+    "name": "Spotifast Like",
+    "capabilities": ["daemon", "dankbar-widget", "dash-card"],
+    "category": "media",
+    "repo": "https://github.com/gduarte17/HeartBar-DMS",
+    "author": "gduarte17",
+    "description": "Like and unlike the track playing in Spotifast, with every change read back from Spotifast before it is shown",
+    "dependencies": ["spotifast"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/gduarte17/HeartBar-DMS/main/docs/guide/img/registry-screenshot.png",
+    "requires_dms": ">=2.1.0"
+}
